@@ -200,24 +200,13 @@ The relay pickup threshold is selected as approximately **1.5 times the rated se
 
 Transformer rated secondary current:
 
-\[
-I_{rated}=\frac{25\times10^6}
-{\sqrt{3}\times110\times10^3}
-\]
-
-\[
-I_{rated}\approx131.2\ A
-\]
+Irated=(MVA * 1000)/kV*root(3)
+Irated=131.2A
 
 Relay pickup setting:
 
-\[
-I_{pickup}=1.5\times131.2
-\]
-
-\[
-\boxed{I_{pickup}\approx196\ A}
-\]
+I=Irated*1.5
+I=196A  (approx)
 
 This setting provides an overcurrent detection threshold above the transformer's rated full-load current.
 
